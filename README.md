@@ -7,6 +7,7 @@ AI coded app for selecting photos after shoot (faster than lightroom)
 ## Support
 
 - Windows 10/11
+  
 *`MacOS will be supported soon`*
 
 ## Functions
